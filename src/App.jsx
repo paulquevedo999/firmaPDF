@@ -80,7 +80,7 @@ function App() {
       formData.append("height", altoFirma);
       formData.append("viewWidth", anchoVistaPDF);
 
-      const response = await fetch("http://localhost:4000/firmar-pdf", {
+      const response = await fetch("https://firmaendfirma-dc56fc687c34.herokuapp.com/firmar-pdf", {
         method: "POST",
         body: formData,
       });
